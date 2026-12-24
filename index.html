@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>صفحة خاصة</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<style id="ls">
+:root{color-scheme:light dark}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;font:17px/1.6 Tahoma,Arial,sans-serif;background:light-dark(#f1f7f3,#101211);color:light-dark(#111,#f1f4f2)}
+#lock{width:min(400px,100%);background:light-dark(#fff,#191e1b);border:1px solid light-dark(#d9dedb,#333a36);border-radius:14px;padding:26px}
+#lock h1{font-size:22px;margin:0 0 14px}#lock label{display:block;margin-bottom:6px}
+#lock input{width:100%;font:inherit;padding:11px;border:1px solid light-dark(#8b938f,#6b746f);border-radius:8px;background:transparent;color:inherit;direction:ltr;text-align:left}
+#lock button{width:100%;margin-top:14px;padding:12px;font:inherit;font-weight:700;border:0;border-radius:8px;background:light-dark(#111,#b8f5d0);color:light-dark(#fff,#111);cursor:pointer}
+#lock button:disabled{opacity:.6}#msg{min-height:1.6em;margin:12px 0 0;color:light-dark(#a3261d,#ff9d92)}
+</style></head><body>
+<form id="lock"><h1>صفحة خاصة</h1><label for="pw">كلمة السر</label><input id="pw" type="password" autocomplete="current-password" autofocus required><button id="go">دخول</button><p id="msg" role="alert"></p></form>
+<noscript>الصفحة تحتاج تشغيل JavaScript.</noscript>
+<script src="lock.js"></script></body></html>
