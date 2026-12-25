@@ -19,7 +19,7 @@
     return new Response(new Blob([c.subarray(4, 4 + len)]).stream().pipeThrough(new DecompressionStream('gzip')));
   }
   $('lock').addEventListener('submit', async e => {
-    e.preventDefault(); const b = $('go'), m = $('msg'); b.disabled = true; m.textContent = ''; b.textContent = 'جاري الفتح…';
+    e.preventDefault(); const b = $('go'), m = $('msg'); b.disabled = true; m.textContent = '';
     try {
       const k = await (await get('key.json')).json();
       const base = await S.importKey('raw', te.encode($('pw').value.normalize('NFKC').trim()), 'PBKDF2', false, ['deriveKey']);
@@ -31,7 +31,7 @@
       window.vault = file; $('ls').textContent = app.css; document.title = app.title; document.body.className = 'home'; document.body.innerHTML = app.html;
       const s = document.createElement('script'); s.src = URL.createObjectURL(new Blob([app.js], { type: 'text/javascript' })); document.body.append(s);
     } catch (x) {
-      m.textContent = x.message === 'pw' ? 'كلمة السر غير صحيحة.' : 'تعذّر الفتح. تأكد من الاتصال ومن تحديث المتصفح.'; b.disabled = false; b.textContent = 'دخول'; $('pw').select();
+      m.textContent = x.message === 'pw' ? 'كلمة السر غير صحيحة.' : 'تعذّر الفتح. تأكد من الاتصال ومن تحديث المتصفح.'; b.disabled = false; $('pw').select();
     }
   });
 })();
